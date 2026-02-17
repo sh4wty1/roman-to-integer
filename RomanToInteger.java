@@ -54,7 +54,7 @@ public class RomanToInteger {
 
     public static void main(String[] args) {
         RomanToInteger sol = new RomanToInteger();
-        System.out.println(sol.romanToInt("MCMXCIV"));
+        String input = args.length > 0 ? args[0] : "MCMXCIV";
+        System.out.println(sol.romanToInt(input));
     }
 }
-
